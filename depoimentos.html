@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+    <html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+        <title>Pivô Power</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+     <nav class="navbar">
+<div class="logo">
+    <a href="index.html"><img src="img/LOGO2.png" alt="Logo da empresa Pivô Power exibindo um pivô central estilizado em azul sobre fundo branco, transmitindo sensação de inovação e tecnologia" width="170"></a>
+</div>
+<div class="menu">
+  <a href="index.html">Início</a>
+  <a href="contato.html">Contato</a>
+
+   <div id="zap">
+     <a class="icon1" href="https://api.whatsapp.com/send/?phone=5577998450842&text=Ol%C3%A1+Piv%C3%B4+Power%21+Gostaria+de+solicitar+atendimento.+&type=phone_number&app_absent=0" target="_blank">
+  <img class="whatsapp" src="img/whatsapp.png" alt="logo whatsapp" width="20"></a>
+  
+  <a class="icon2" href="https://api.whatsapp.com/send/?phone=5577998450842&text=Ol%C3%A1+Piv%C3%B4+Power%21+Gostaria+de+solicitar+atendimento.+&type=phone_number&app_absent=0" target="_blank">
+  <img class="whatsapp" src="img/whatsapp2.0.png" alt="logo whatsapp" width="20"></a>
+</div>
+<div id="insta">
+  <a class="icon1" href="https://www.instagram.com/pivo__power?utm_source=ig_web_button_share_sheet&igsh=N2lyd3EycjBpbzdu" target="_blank">
+  <img class="instagram" src="img/instagram.png" alt="logo instagram" width="20"></a>
+
+  <a class="icon2" href="https://www.instagram.com/pivo__power?utm_source=ig_web_button_share_sheet&igsh=N2lyd3EycjBpbzdu" target="_blank">
+  <img class="instagram" src="img/instagram2.0.png" alt="logo instagram" width="20"></a>
+  </div>
+  <a id="botao" href="cliente.html">Área do cliente</a>
+  </div>
+</div>
+</nav>
+
+<section>
+     <h2>Depoimentos</h2>
+  <p class="titulo">Quem utiliza os sistemas <strong>PIVÔ POWER</strong>, aprova!</p>
+  <div class="depoimentos-slider">
+  <div class="depoimentos">
+    <div class="depoimento">
+      <p>" A economia que eu tenho com o sistema de vocês é gigantesca por não precisar de mão de obra no pivô, outra economia é na programação de desligamento automático."</p>
+      <h3>MARTIN GROSS - FAZENDA VARGEM BONITA</h3>
+    </div>
+    <div class="depoimento">
+      <p>"O sistema de vocês é o mais prático e eficiente, confio mais na tecnologia da Pivô Power."</p>
+      <h3>SLC AGRICOLA - FAZENDA PAYSANDU</h3>
+</div>
+      <div class="depoimento">
+ <p>"Vocês trouxeram economia em mão de obra para execução da atividade, redução de combustível, agilidade e maior aproveitamento do recurso hídrico."</p>
+<h3>ELTON SARTORI - FAZENDA D.HILDA</h3>
+ </div>
+    </div>
+    <!-- mais depoimentos... -->
+  </div>
+  <div class="slider-nav">
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </div>
+</div>
+
+    <p class="fim">E + DE 50 CLIENTES SATISFEITOS!</p>
+</section>
+
+<footer>
+  <div class="rodape">
+    <a href="index.html"><img src="img/LOGO2.png" alt="Logo da empresa Pivô Power exibindo um pivô central estilizado em azul sobre fundo branco, transmitindo sensação de inovação e tecnologia" width="170"></a>
+    <p>&copy; 2025 Pivô Power. Todos os direitos reservados.</p>
+    <p>Desenvolvido por <a href="RFS.html" target="_blank">RFS.</a></p>
+  </div>
+</footer>
+</body>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  let slideIndex = 0;
+  const slides = document.getElementsByClassName('depoimento');
+
+  function showSlide(index) {
+    // Ajusta índice para ciclar no intervalo válido
+    if (index >= slides.length) { slideIndex = 0; }
+    if (index < 0) { slideIndex = slides.length - 1; }
+    // Esconde todos os slides
+    for (let i = 0; i < slides.length; i++) {
+      slides[i].classList.remove('active');
+    }
+    // Exibe o slide atual
+    slides[slideIndex].classList.add('active');
+  }
+
+  // Exibe o primeiro slide inicialmente
+  showSlide(slideIndex);
+
+  // Rotação automática: avança um slide a cada 5 segundos
+  setInterval(function() {
+    slideIndex++;
+    showSlide(slideIndex);
+  }, 5000);
+
+  // Navegação manual: adiciona ouvintes de clique às setas
+  document.querySelector('.prev').addEventListener('click', function() {
+    slideIndex--;
+    showSlide(slideIndex);
+  });
+  document.querySelector('.next').addEventListener('click', function() {
+    slideIndex++;
+    showSlide(slideIndex);
+  });
+});
+</script>
+
+</html>

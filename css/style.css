@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.navbar{
+  display: flex;
+  flex-flow: row wrap;
+  height: 90px;
+  background-color: rgb(0, 0, 0);
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  position: fixed;
+}
+
+.logo {
+  flex: 20%;
+ /*border: 1px solid red;*/
+ margin-left: 10%;
+}
+
+.menu {
+  flex: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  /*border: 1px solid blue;*/
+  padding: 10px;
+  margin-right: 10%;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+ font-size: 15px;
+ padding: 20px 16px;
+}
+
+#botao {
+  background-color: red;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 5px;
+  margin-left: 5%;
+}
+
+.menu a:hover {
+ color: red;
+ margin-top: 5px;
+}
+
+#botao:hover {
+  background-color: white;
+  color: red;
+}
+
+.header {
+  display: flex;
+  flex-flow: row wrap;
+  height: 600px;
+  /*background: gray;*/
+  justify-content: center;
+  align-items: center;
+}
+
+.img-headline {
+ margin-left: 10%;
+ flex:40%;
+ /*border:1px solid black;*/
+ max-width: 100%;
+ text-align: center;
+ align-content: center;
+ margin-top: 200px;
+}
+
+.headline {
+ margin-right: 10%;
+ flex:40%;
+ margin-top: 200px;
+ /*border:1px solid black;*/
+}
+
+.headline h2 {
+  font-weight: 900;
+  font-size: 20px;
+  letter-spacing: 15px;
+  color: rgb(0, 0, 0);
+  padding: 0;
+  margin: 0;
+}
+
+.headline h1 {
+  font-weight: 900;
+  font-size: 80px;
+  color: rgb(0, 0, 0);
+    padding: 0;
+  margin: 0;
+}
+
+.headline p {
+  
+  color: gray(0, 0, 0);
+  text-align: left;
+  
+}
+
+.btn{
+  display: inline-block;
+  background: red;
+  padding: 10px 25px;
+  margin-top: 10px;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.btn:hover {
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+}
+
+section {
+  display: inline-block;
+  margin-top: 80px;
+  /*border: 1px solid black;*/
+  margin-left: 10%;
+  margin-right: 10%;
+  height: 400px;
+  text-align: center;
+  padding: 5%;
+  width: 80%;
+}
+
+section h2 {
+  display: flex;
+  justify-content: center;
+   font-size: 18px;
+   font-weight: 500;
+   margin: 0;
+  color: red;
+  margin-bottom: 10px;
+}
+
+section p {
+  width: 100%;
+   font-size: 50px;
+   margin: 0;
+  color: rgb(0, 0, 0);
+}
+
+.cards {
+  display:flex;
+ margin-top: 5%;
+ justify-content: center;
+}
+
+.card{
+  display: inline-block;
+  width: 30%;
+  padding: 20px;
+  margin: 1%;
+  /*border:1px solid black;*/
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+  margin-top: 100px;
+  background-color: black;
+  color: white;
+  height: 200px;
+  text-align: center;
+  align-content: center;
+  padding: 20px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+}
+
+#zap .icon2{
+  display:none;
+}
+
+#insta .icon2{
+  display: none;
+}
+
+#zap:hover .icon1{
+  display: none;
+}
+
+#zap:hover .icon2{
+  display: flex;
+}
+
+#insta:hover .icon1{
+  display: none;
+}
+
+#insta:hover .icon2{
+  display: flex;
+}
+
+container {
+  margin-right: 10%;
+  margin-left: 10%;
+  border-radius: 15px;
+   display:flex;
+ margin-top: 10%;
+  background-color: rgb(0, 0, 0);
+  color: white;
+}
+
+container div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+container p{
+ display: inline block;
+  border-right: 1px solid white;
+  width: 30%;
+  padding: 20px;
+  font-size: 18px;
+
+}
+
+.ultimo{
+  border: none;
+}
+
+.depoimentos {
+margin-top: 5%;
+height: 300px;
+font-size: small;
+
+}
+.depoimentos p {
+  font-size: 23px;
+}
+
+.titulo{
+  font-size: 30px;
+  border-bottom: 1px solid red;
+  padding-bottom: 20px;
+}
+
+.fim {
+  margin-top: 70px;
+  font-size: 25px;
+font-weight: bold;
+}
+
+.depoimentos-slider {
+  position: relative;
+  overflow: hidden;    /* esconde depoimentos fora da área visível */
+  width: 100%;
+}
+
+.depoimentos {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 100%;
+}
+
+/* Cada depoimento ocupa 100% do contêiner */
+.depoimentos .depoimento {
+  flex: 0 0 100%;
+  display: none;       /* esconde por padrão */
+}
+
+/* Exibe apenas o depoimento ativo */
+.depoimentos .depoimento.active {
+  display: block;
+}
+
+/* Estilo das setas de navegação */
+.slider-nav {
+  text-align: center;
+}
+.slider-nav button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 24px;
+  margin: 0 5px;
+}
